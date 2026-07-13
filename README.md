@@ -69,3 +69,5 @@ The solver uses recursive backtracking:
 3. Continue to the next column when safe.
 4. Backtrack and try another row when needed.
 5. Print the board when all columns contain a valid queen.
+
+## I know simpler solution may exist, but this is my way to use backtracking and solve this problem on my own through imagination and planing. Verry happy!
