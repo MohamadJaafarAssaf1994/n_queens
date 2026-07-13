@@ -6,7 +6,7 @@
 /*   By: mohassaf <mohassaf@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/13 16:00:03 by mohassaf          #+#    #+#             */
-/*   Updated: 2026/07/13 16:29:01 by mohassaf         ###   ########.fr       */
+/*   Updated: 2026/07/13 17:33:44 by mohassaf         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ void	free_tab(int **tab, int length)
 	free(tab);
 }
 
-void	put_number(int nbr)
+static void	put_number(int nbr)
 {
 	char	digit;
 
