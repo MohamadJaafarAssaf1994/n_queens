@@ -70,4 +70,4 @@ The solver uses recursive backtracking:
 4. Backtrack and try another row when needed.
 5. Print the board when all columns contain a valid queen.
 
-## I know simpler solution may exist, but this is my way to use backtracking and solve this problem on my own through imagination and planing. Very happy!
+## I know simpler solution may exist, but this is my way to use backtracking and solve this problem on my own through imagination and perseverance Very happy!
