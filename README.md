@@ -19,6 +19,27 @@ Compile the program with:
 cc -Wall -Wextra -Werror main.c aux.c -o n_queens
 ```
 
+## Tester
+
+A tester script is included in `tester.sh`. It compiles the `.c` files found in
+`rendu_dir` and checks the expected number of solutions for `n=2`, `n=3`,
+`n=4`, and `n=8`.
+
+Run it with:
+
+```sh
+bash tester.sh
+```
+
+By default, `rendu_dir` is set to the current directory:
+
+```sh
+rendu_dir="."
+```
+
+If your submitted files are in another folder, change `rendu_dir` in
+`tester.sh` before running the tester.
+
 ## Usage
 
 ```sh
@@ -70,4 +91,4 @@ The solver uses recursive backtracking:
 4. Backtrack and try another row when needed.
 5. Print the board when all columns contain a valid queen.
 
-## I know simpler solution may exist, but this is my way to use backtracking and solve this problem on my own through imagination and perseverance Very happy!
+## I know that simpler solution may exist, but this is my way to use backtracking so I am keeping it  as long as it works.
